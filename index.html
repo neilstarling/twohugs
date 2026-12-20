@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7ede8">
+    <meta name="description" content="A little birthday surprise, made with love.">
+    <title>A little birthday surprise</title>
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="page-glow" aria-hidden="true"></div>
+    <main>
+      <section class="envelope" id="envelope" aria-labelledby="cover-title">
+        <div class="cover-copy">
+          <p class="eyebrow"><span class="tiny-heart" aria-hidden="true">♥</span> A little something, just for you</p>
+          <h1 id="cover-title">Today is all<br>about <em>you.</em></h1>
+          <p class="cover-intro">A birthday note, a familiar cuddle, and a whole lot of love.</p>
+          <button class="open-button" id="open-card" type="button">
+            Open your birthday card <span aria-hidden="true">↗</span>
+          </button>
+          <p class="cover-signoff">Made with love, always</p>
+        </div>
+        <figure class="cover-photo">
+          <img src="./20261215_091200.jpg" alt="Two beloved dogs cuddled together on a soft blanket">
+          <figcaption>Our little bundle of joy</figcaption>
+        </figure>
+        <span class="cover-sparkle sparkle-one" aria-hidden="true">✳</span>
+        <span class="cover-sparkle sparkle-two" aria-hidden="true">✦</span>
+      </section>
+
+      <article class="birthday-card" id="birthday-card" aria-labelledby="birthday-title" tabindex="-1" hidden>
+        <header class="card-heading">
+          <p class="eyebrow"><span class="tiny-heart" aria-hidden="true">♥</span> To my favourite person</p>
+          <h2 id="birthday-title">Happy Birthday,<br><em>my love.</em></h2>
+          <p class="birthday-message">
+            Every day is brighter with you in it. I hope this next trip around the sun
+            brings you all the little joys, big laughs, and warm cuddles you deserve.
+          </p>
+          <p class="birthday-message message-last">I’m so lucky I get to do life with you.</p>
+        </header>
+
+        <section class="memories" aria-label="A birthday memory">
+          <div class="memory-video">
+            <p class="memory-label">A little hug, whenever you need one</p>
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              poster="./20261215_091200.jpg"
+              aria-label="A short video of our two dogs cuddling"
+            >
+              <source src="./Two_hugs_embracing_with_zoom_bacfc2f7.mp4" type="video/mp4">
+              Your browser does not support embedded video. You can still enjoy the photo below.
+            </video>
+          </div>
+          <figure class="memory-photo">
+            <img src="./20261215_091200.jpg" alt="Our two dogs tucked up together">
+            <figcaption>Best seat in the house: right beside you.</figcaption>
+          </figure>
+        </section>
+
+        <footer class="card-footer">
+          <p class="footer-wish">Here’s to more love, more laughter,<br>and more days like this.</p>
+          <p class="signature">All my love, <span>always</span> <span class="signature-heart" aria-hidden="true">♥</span></p>
+          <button class="replay-button" id="replay-card" type="button">Read it again <span aria-hidden="true">↺</span></button>
+        </footer>
+      </article>
+    </main>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

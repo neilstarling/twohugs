@@ -1,0 +1,18 @@
+{
+  "name": "A Little Birthday Surprise",
+  "short_name": "Birthday Love",
+  "description": "A birthday note, a familiar cuddle, and a whole lot of love.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7ede8",
+  "theme_color": "#f7ede8",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
