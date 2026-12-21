@@ -1,6 +1,6 @@
 # A Little Birthday Surprise
 
-A small, static birthday e-card featuring the included photo and video. It has no build step or external dependencies, and can be hosted on GitHub Pages or another static host.
+A small, static birthday e-card featuring the included photo and video, plus a four-image road-trip gallery on the cover. It has no build step or external dependencies, and can be hosted on GitHub Pages or another static host.
 
 ## Preview
 

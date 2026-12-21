@@ -1,11 +1,15 @@
-const CACHE_NAME = "birthday-card-v3";
+const CACHE_NAME = "birthday-card-v5";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
   "./manifest.webmanifest",
-  "./20261215_091200.jpg"
+  "./20261215_091200.jpg",
+  "./BikeImage1.jpg",
+  "./BikeImage2.jpg",
+  "./BikeImage3.jpg",
+  "./BikeImage4.jpg"
 ];
 
 self.addEventListener("install", (event) => {
